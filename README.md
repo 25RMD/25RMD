@@ -1,3 +1,5 @@
+<img src="assets/header.svg" alt="Daniel Utho. Immersive web, mobile and WebGL experiences." width="100%">
+
 # Daniel Utho
 
 **Frontend & full-stack developer based in Abuja, Nigeria.** I build fast, motion-rich web experiences with React, Next.js and Three.js, and the APIs behind them in Node.js and TypeScript.
@@ -32,6 +34,16 @@ For 4+ years I've shipped production websites and apps for agencies, startups, N
 | [**Owambe House**](https://github.com/25RMD/owambe-house-website) | Cinematic brand site for a Nigerian fashion label | Next.js · GSAP · Framer Motion |
 
 **Client work I've shipped** (code is private): [EE Wellness](https://eewellnesshub.com) · [Tracklearn](https://tracklearn.org) · [Platz](https://platz-landtokenization.vercel.app) · [Precog](https://precog.trade) · [Tomsu Foundation](https://tdf-front.pages.dev/)
+
+---
+
+### Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/25RMD/25RMD/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/25RMD/25RMD/output/snake-light.svg">
+  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/25RMD/25RMD/output/snake-dark.svg">
+</picture>
 
 ---
 
