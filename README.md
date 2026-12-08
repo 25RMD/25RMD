@@ -26,10 +26,10 @@ For 3+ years I've shipped production websites and apps for agencies, startups, N
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [**Interactive portfolio**](https://github.com/25RMD/portfolio) | A scroll-driven 3D walk through my work, with an animated character, project "worlds" and post-processing | React · R3F · Three.js · GSAP |
-| [**TON AI Copilot**](https://github.com/25RMD/TON-AI-Copilot) | Telegram-native, non-custodial trading assistant for TON with AI strategy parsing, token risk scoring and charts | TypeScript · NestJS · Prisma · Redis · Gemini |
-| [**Moghene**](https://github.com/25RMD/moghene) | Fashion e-commerce platform: editorial storefront, admin inventory app and REST API with image pipeline | React · Express · PostgreSQL · Cloudinary |
-| [**Black Lotus**](https://github.com/25RMD/Blacklotus-Dev-Agency-) | Marketing site and blog for a software agency, with WebGL shaders, smooth scroll and SEO | React Router · TypeScript · Three.js |
-| [**Owambe House**](https://github.com/25RMD/owambe) | Cinematic brand site for a Nigerian fashion label | Next.js · GSAP · Framer Motion |
+| [**TON AI Copilot**](https://github.com/25RMD/ton-ai-copilot) | Telegram-native, non-custodial trading assistant for TON with AI strategy parsing, token risk scoring and charts | TypeScript · NestJS · Prisma · Redis · Gemini |
+| [**Moghene**](https://github.com/25RMD/moghene-ecommerce) | Fashion e-commerce platform: editorial storefront, admin inventory app and REST API with image pipeline | React · Express · PostgreSQL · Cloudinary |
+| [**Black Lotus**](https://github.com/25RMD/black-lotus-website) | Marketing site and blog for a software agency, with WebGL shaders, smooth scroll and SEO | React Router · TypeScript · Three.js |
+| [**Owambe House**](https://github.com/25RMD/owambe-house-website) | Cinematic brand site for a Nigerian fashion label | Next.js · GSAP · Framer Motion |
 
 **Client work I've shipped** (code is private): [EE Wellness](https://eewellnesshub.com) · [Tracklearn](https://tracklearn.org) · [Platz](https://platz-landtokenization.vercel.app) · [Precog](https://precog.trade) · [Tomsu Foundation](https://tdf-front.pages.dev/)
 
