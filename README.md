@@ -37,6 +37,7 @@ For 4+ years I've shipped production websites and apps for agencies, startups, N
 
 ---
 
+<!-- SNAKE: re-enable once GitHub Actions can run on this account
 ### Contributions
 
 <picture>
@@ -44,8 +45,7 @@ For 4+ years I've shipped production websites and apps for agencies, startups, N
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/25RMD/25RMD/output/snake-light.svg">
   <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/25RMD/25RMD/output/snake-dark.svg">
 </picture>
-
----
+-->
 
 ### Get in touch
 
