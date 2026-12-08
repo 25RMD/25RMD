@@ -2,7 +2,7 @@
 
 **Frontend & full-stack developer based in Lagos, Nigeria.** I build fast, motion-rich web experiences with React, Next.js and Three.js, and the APIs behind them in Node.js and TypeScript.
 
-For 3+ years I've shipped production websites and apps for agencies, startups, NGOs and Web3 teams. I care about interfaces that feel considered: smooth scroll, purposeful animation, real 3D where it adds something, and performance that holds up on a phone.
+For 5+ years I've shipped production websites and apps for agencies, startups, NGOs and Web3 teams. I care about interfaces that feel considered: smooth scroll, purposeful animation, real 3D where it adds something, and performance that holds up on a phone.
 
 🌐 **Portfolio:** [danielutho.vercel.app](https://danielutho.vercel.app) · 𝕏 [@r25aum](https://x.com/r25aum)
 
