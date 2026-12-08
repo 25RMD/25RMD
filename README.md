@@ -1,14 +1,14 @@
-# Hi, I'm Daniel Utho 👋
+# Daniel Utho
 
 **Frontend & full-stack developer based in Abuja, Nigeria.** I build fast, motion-rich web experiences with React, Next.js and Three.js, and the APIs behind them in Node.js and TypeScript.
 
 For 4+ years I've shipped production websites and apps for agencies, startups, NGOs and Web3 teams. I care about interfaces that feel considered: smooth scroll, purposeful animation, real 3D where it adds something, and performance that holds up on a phone.
 
-🌐 **Portfolio:** [danielutho.vercel.app](https://danielutho.vercel.app) · 💼 [LinkedIn](https://www.linkedin.com/in/danielutho) · 𝕏 [@r25aum](https://x.com/r25aum)
+**Portfolio:** [danielutho.vercel.app](https://danielutho.vercel.app) · [LinkedIn](https://www.linkedin.com/in/danielutho) · X [@r25aum](https://x.com/r25aum)
 
 ---
 
-### 🛠️ Tech I work with
+### Tech I work with
 
 | Area | Tools |
 | --- | --- |
@@ -21,7 +21,7 @@ For 4+ years I've shipped production websites and apps for agencies, startups, N
 
 ---
 
-### 🚀 Featured work
+### Featured work
 
 | Project | What it is | Stack |
 | --- | --- | --- |
@@ -35,6 +35,6 @@ For 4+ years I've shipped production websites and apps for agencies, startups, N
 
 ---
 
-### 📫 Get in touch
+### Get in touch
 
 I'm open to frontend, full-stack and creative-developer roles. The best way to reach me is through [LinkedIn](https://www.linkedin.com/in/danielutho) or my [portfolio](https://danielutho.vercel.app).
