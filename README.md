@@ -2,9 +2,9 @@
 
 # Daniel Utho
 
-**Frontend & full-stack developer based in Abuja, Nigeria.** I build fast, motion-rich web experiences with React, Next.js and Three.js, and the APIs behind them in Node.js and TypeScript.
+**Frontend & mobile engineer based in Abuja, Nigeria.** I build web and mobile products with React, React Native and Next.js, and the APIs behind them in Node.js and TypeScript.
 
-For 4+ years I've shipped production websites and apps for agencies, startups, NGOs and Web3 teams. I care about interfaces that feel considered: smooth scroll, purposeful animation, real 3D where it adds something, and performance that holds up on a phone.
+For 4 years I've built production websites and apps for startups, NGOs and Web3 teams, with five apps live on the App Store. I care about interfaces that feel considered: smooth scroll, purposeful animation, real 3D where it adds something, and performance that holds up on a phone.
 
 **Portfolio:** [danielutho.vercel.app](https://danielutho.vercel.app) · [LinkedIn](https://www.linkedin.com/in/danielutho) · X [@r25aum](https://x.com/r25aum)
 
@@ -33,7 +33,17 @@ For 4+ years I've shipped production websites and apps for agencies, startups, N
 | [**Black Lotus**](https://github.com/25RMD/black-lotus-website) | Marketing site and blog for a software agency, with WebGL shaders, smooth scroll and SEO | React Router · TypeScript · Three.js |
 | [**Owambe House**](https://github.com/25RMD/owambe-house-website) | Cinematic brand site for a Nigerian fashion label | Next.js · GSAP · Framer Motion |
 
-**Client work I've shipped** (code is private): [EE Wellness](https://eewellnesshub.com) · [Tracklearn](https://tracklearn.org) · [Platz](https://platz-landtokenization.vercel.app) · [Precog](https://precog.trade) · [Tomsu Foundation](https://tdf-front.pages.dev/)
+**Published apps** (code is private)
+
+| App | What it is | Links |
+| --- | --- | --- |
+| **EE Wellness Hub** | Memberships, check-in and bookings for a wellness club | [Site](https://eewellnesshub.com) · [App Store](https://apps.apple.com/app/id6753587003) |
+| **Initlang** | Hausa-first AI assistant with live voice | [Site](https://initlang.com) · [App Store](https://apps.apple.com/app/id6796312379) · [Google Play](https://play.google.com/store/apps/details?id=com.initlang.app) |
+| **RentMate** | Rooms and flatmates matched on compatibility | [Site](https://rentmateapp.org) · [App Store](https://apps.apple.com/app/id6765994501) · [Google Play](https://play.google.com/store/apps/details?id=com.rentmate.expo) |
+| **TrackLearn** | Lesson planning and review for schools | [Site](https://tracklearn.org) · [App Store](https://apps.apple.com/app/id6756925183) · [Google Play](https://play.google.com/store/apps/details?id=com.tracklearn.app) |
+| **HARDSUM** | Daily maths puzzle game | [Site](https://hardsum.vercel.app) · [App Store](https://apps.apple.com/app/id6787540780) |
+
+**Also:** [Ark](https://www.usearkapp.xyz), private Bitcoin payments on Solana (test network) · [Tomsu Foundation](https://tdf-front.pages.dev/)
 
 ---
 
